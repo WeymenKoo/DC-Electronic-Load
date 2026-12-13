@@ -41,6 +41,6 @@ Programmable DC load for testing supplies and bucks. STM32F103 control board sta
 | [`hardware/`](hardware/README.md) | Altium projects, schematics (PDF), Gerbers, BOM, netlists |
 | [`firmware/`](firmware/README.md) | STM32 firmware (written by Claude) |
 | [`gui/`](gui/README.md) | Control GUI, Windows/macOS (written by Claude) |
-| [`bench_test/`](bench_test/README.md) | Raw data, scope captures |
+| [`bench_test/`](bench_test/README.md) | Raw data, scope captures, bench scripts (Python, written by Claude) |
 | [`BENCH.md`](BENCH.md) | Full test cases and method |
 | [`RevB/`](RevB/README.md) | Rev B plan: 10 A, 150 W |
