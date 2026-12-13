@@ -13,4 +13,4 @@ board), on a heat-pipe tower heatsink.
 Header pinout (identical on both boards): 1, 2, 7, 8, 11, 12, 15 GND; 3 +3V3; 4, 13 +4.096V; 5 DUT_ISEN; 6 LOAD_CTRL;
 9 TEMP_IN+; 10 DUT_VSEN; 14 FAN−; 16 +12V.
 
-Known faults of this revision and their fixes: [`../README.md`](../README.md#findings), [`../RevB/README.md`](../RevB/README.md).
+Known faults of this revision and their fixes: [`../BENCH.md`](../BENCH.md#findings), [`../RevB/README.md`](../RevB/README.md).

@@ -1,6 +1,6 @@
 # Rev B: plan for the next board
 
-Rev A was built and measured ([results](../README.md)). This is what Rev B has to change, finding by finding.
+Rev A was built and measured ([results](../BENCH.md)). This is what Rev B has to change, finding by finding.
 Nothing here is built yet.
 
 ## Targets

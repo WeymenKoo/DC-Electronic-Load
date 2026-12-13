@@ -1,5 +1,7 @@
 # Rev A firmware (STM32F103RET6)
 
+Written by Claude (Anthropic).
+
 Bare HAL + register-level firmware for the Rev A control board, built with CMake + Arm GNU and flashed through an
 ST-Link on header P2 (SWDIO, SWCLK, GND only). Source: `Core/Src/main.c`. `bringup_2024/` is the original
 STM32CubeIDE bring-up project (DAC sweep), kept for reference.
