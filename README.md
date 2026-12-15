@@ -1,6 +1,6 @@
 # DC Electronic Load · Rev A
 
-Programmable DC load for testing supplies and bucks. STM32F103 control board stacked on a 2 × IRF530 power board, heat-pipe tower, USB-C. Altium. Built Nov 2024, bench-tested Nov 2026.
+Programmable DC load for testing supplies and bucks. STM32F103 control board stacked on a 2 × IRF530 power board, heat-pipe tower, USB-C. Altium. Built Nov 2024, bench-tested Nov 2026. **On hiatus:** no Rev B for now.
 
 ![Rev A on the bench](bench_test/photos/board_on_bench.jpg)
 
@@ -43,4 +43,4 @@ Programmable DC load for testing supplies and bucks. STM32F103 control board sta
 | [`gui/`](gui/README.md) | Control GUI, Windows/macOS (written by Claude) |
 | [`bench_test/`](bench_test/README.md) | Raw data, scope captures, bench scripts (Python, written by Claude) |
 | [`BENCH.md`](BENCH.md) | Full test cases and method |
-| [`RevB/`](RevB/README.md) | Rev B plan: 10 A, 150 W |
+| [`RevB/`](RevB/README.md) | Rev B plan: 10 A, 150 W (schematic and placement only; on hold) |
