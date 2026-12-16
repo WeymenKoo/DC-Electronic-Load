@@ -6,7 +6,7 @@
   "probe_map": null,
   "instruments": {
     "load": "REVB-ELOAD-TEST,0.1.0,Nov 21 2026 05:09:48",
-    "psu": "KORAD KA3005P V1.5 ",
+    "psu": "KORAD KA3005P V1.5",
     "scope": null,
     "ports": {
       "load": "COM4",
