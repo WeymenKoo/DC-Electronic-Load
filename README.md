@@ -48,3 +48,7 @@ Programmable DC load for testing supplies and bucks. STM32F103 control board sta
 | [`bench_test/`](bench_test/README.md) | Raw data, scope captures, bench scripts (Python, written by Claude) |
 | [`BENCH.md`](BENCH.md) | Full test cases and method |
 | [`next-revision/`](next-revision/README.md) | What the Rev A findings mean for a next revision (no design yet) |
+
+## Licence
+
+Hardware design files (`hardware/`, `next-revision/`): [CERN-OHL-S-2.0](LICENSE). Firmware, GUI and bench scripts (`firmware/`, `gui/`, `bench_test/`): [MIT](LICENSE-MIT).
