@@ -23,7 +23,7 @@
   },
   "instruments": {
     "load": "REVB-ELOAD-TEST,0.1.0,Nov 21 2026 05:09:48",
-    "psu": "KORAD KA3005P V1.5 ",
+    "psu": "KORAD KA3005P V1.5",
     "scope": "RIGOL TECHNOLOGIES,DHO804,<serial removed>,00.01.05",
     "ports": {
       "load": "COM4",

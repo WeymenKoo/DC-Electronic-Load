@@ -82,7 +82,7 @@ and the PSU.
 
 ## 4. Next revision
 
-Each finding and the change it drives in the next board: [`../RevB/README.md`](../RevB/README.md).
+Each finding and the change it drives in the next board: [`../next-revision/README.md`](../next-revision/README.md).
 
 ## 5. Plots
 

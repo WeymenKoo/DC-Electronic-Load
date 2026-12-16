@@ -185,7 +185,7 @@ The DAC chain is 1.003 mV/code, with a divider ratio of 0.151 (0.150 designed). 
 | N3 | new | 5 mA at DAC code 0 |
 | N4 | new | 4.096 V reference 3 mV low on USB power |
 
-What changes in the next board: [`RevB/`](RevB/README.md).
+What the findings mean for a next revision: [`next-revision/`](next-revision/README.md).
 
 ## Using it
 
