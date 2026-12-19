@@ -38,6 +38,12 @@ Programmable DC load for testing supplies and bucks. STM32F103 control board sta
 | N3 | new | 5 mA at DAC code 0 |
 | N4 | new | 4.096 V reference 3 mV low on USB power |
 
+## How AI was used
+
+Claude (Anthropic) was my automation layer for the bench session: instrument drivers, test scripts with a safety monitor, the analysis, the thermal model and labels on every scope capture. I designed the boards without AI (2024), set the test plan and hard limits, and did all the probing and sign-off. 27 logged runs took 3 h 55 min on 21 Nov 2026. What it did, where it was wrong, and what caught it: [docs/ai-workflow](docs/ai-workflow/README.md).
+
+![Raw scope screenshot next to the labelled version](docs/ai-workflow/img/01-raw-vs-labelled-capture.png)
+
 ## Files
 
 | Path | What |
