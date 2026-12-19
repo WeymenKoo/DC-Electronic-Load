@@ -22,3 +22,5 @@ These are the directions each Rev A finding points to, not decisions.
 | Hot plug from a stiff source (untested) | Covered by a dropout anti-wind-up; test with a battery |
 
 Measured Rev A numbers behind each row: [`../bench_test/`](../bench_test/README.md).
+
+Requirements, schematic-review items the bench did not cover, and the lessons log: [`revb-context.md`](revb-context.md).

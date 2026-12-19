@@ -68,7 +68,7 @@ Press the PSU OUTPUT button if the heatsink reaches 80 °C or anything smells / 
 [abort] end of test: DAC 0, DISARM, OUT0 sent
 ```
 
-The per-test scripts are not published; only the drivers are.
+The per-test scripts are in `bench_test/bench/tests/`.
 
 | Time (21 Nov) | Test | Run folder |
 |---|---|---|
