@@ -1,0 +1,5 @@
+#!/bin/sh
+# Blocks a push that would publish local paths, host names, private e-mail
+# addresses, image EXIF or a PDF Author field. Turn it on once per clone:
+#   git config core.hooksPath .githooks
+exec python3 "$(git rev-parse --show-toplevel)/.github/opsec_check.py"

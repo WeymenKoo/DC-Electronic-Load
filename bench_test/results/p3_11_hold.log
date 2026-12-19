@@ -1,7 +1,7 @@
 ========================================================================
 Phase 3.11: hold code 393 (~1.0 A) at 3.0 V (3.0 W) for up to 15.0 min while the operator measures with the DMM. Stop: results/STOP.
 ========================================================================
-[run] G:\Other computers\MBA 1\Documents\Project\01 Hardware\DC Load Box\bench\revb_limit_test\results\2026-11-21_211155_p3_11_shortfall
+[run] DC Load Box\bench\revb_limit_test\results\2026-11-21_211155_p3_11_shortfall
 HOLD START 21:12:01
 21:12:02  I 1.002 A  ISEN 1.009 A  Source1 (CH2)    nan mV  Source2 (CH1, offset err)    nan mV
 21:12:14  I 1.002 A  ISEN 1.008 A  Source1 (CH2)    nan mV  Source2 (CH1, offset err)    nan mV

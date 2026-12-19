@@ -4,7 +4,7 @@ STEP 36 <-> 712 (0.10 <-> 1.94 A requested), half period 50 ms.
 Captures: rising + falling edge at each of [2e-05, 0.0002] s/div. Peak power 8.9 W.
 Probe map 'fets', 20 MHz BW, 16x averaged, trigger Gate1.
 Probe map 'fets' (all grounds on GND / DUT-, probes at 10x):
-[run] G:\Other computers\MBA 1\Documents\Project\01 Hardware\DC Load Box\bench\revb_limit_test\results\2026-11-21_202523_p3_5_step_5V
+[run] DC Load Box\bench\revb_limit_test\results\2026-11-21_202523_p3_5_step_5V
 rise_20us: captured 10000 pts, Gate1 pp 0.951 V
 fall_20us: captured 10000 pts, Gate1 pp 0.947 V
 rise_200us: captured 10000 pts, Gate1 pp 0.950 V
@@ -16,7 +16,7 @@ STEP 36 <-> 712 (0.10 <-> 1.94 A requested), half period 50 ms.
 Captures: rising + falling edge at each of [2e-05, 0.0002] s/div. Peak power 21.4 W.
 Probe map 'fets', 20 MHz BW, 16x averaged, trigger Gate1.
 Probe map 'fets' (all grounds on GND / DUT-, probes at 10x):
-[run] G:\Other computers\MBA 1\Documents\Project\01 Hardware\DC Load Box\bench\revb_limit_test\results\2026-11-21_202551_p3_5_step_12V
+[run] DC Load Box\bench\revb_limit_test\results\2026-11-21_202551_p3_5_step_12V
 rise_20us: captured 10000 pts, Gate1 pp 0.961 V
 fall_20us: captured 10000 pts, Gate1 pp 0.957 V
 rise_200us: captured 10000 pts, Gate1 pp 0.957 V
@@ -30,7 +30,7 @@ and 5 min cool-down at ~0.1 A. Total ~14 min.
 OPERATOR: film the DMM (TC on the heatsink next to Q2's tab) with the PSU display in frame.
 Press the PSU OUTPUT button if the heatsink reaches 80 °C or anything smells / smokes.
 Probe map 'fets' (all grounds on GND / DUT-, probes at 10x):
-[run] G:\Other computers\MBA 1\Documents\Project\01 Hardware\DC Load Box\bench\revb_limit_test\results\2026-11-21_202620_p3_8_thermal
+[run] DC Load Box\bench\revb_limit_test\results\2026-11-21_202620_p3_8_thermal
 START 20:26:23  (PSU output on, 1.5 A)
 20:26:24    10 W   0.0 min  P 10.00 W  I 1.499 A  gate drop    0.0 mV  slope   nan mV/min  CV/ON
 20:26:40    10 W   0.3 min  P 10.00 W  I 1.499 A  gate drop  -37.6 mV  slope   nan mV/min  CV/ON

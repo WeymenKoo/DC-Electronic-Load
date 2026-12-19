@@ -129,7 +129,7 @@ Claude drafted [BENCH.md](../../BENCH.md), [`bench_test/README.md`](../../bench_
 | One low voltage-readback reading at 7.5 V kept as "unexplained" | None in the results | Analysis showed the stage can only latch high; I found the probe clip had lost contact |
 | A USB power loss logged as a board event | None | Me: I had not plugged the USB-C back in |
 | Next-revision notes asked for an "isolated" power tree | Wrong requirement in the notes | Me, the next morning (commit `bdef23e`) |
-| 36 W written without saying it came from a model; next-revision targets (10 A, 150 W) written as a plan | Overclaim on the README | My claims audit, 16 Dec (commit `57074fd`) |
+| 36 W written without saying it came from a model; next-revision current and power targets written as a plan | Overclaim on the README | My claims audit, 16 Dec (commit `57074fd`) |
 
 The pattern: its arithmetic and fits on data it had were reliable. Its first guesses about the physical setup (trigger settings, stop conditions, what a strange reading meant) were not, and only the bench or I could catch those. Its first drafts also tended to state targets and model results as facts.
 
