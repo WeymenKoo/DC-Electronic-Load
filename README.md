@@ -6,7 +6,18 @@ Programmable DC load for testing supplies and bucks. STM32F103 control board sta
 
 **Code:** firmware, GUI and bench scripts written by Claude (Anthropic). Hardware, test plan, bench work and safety limits by me.
 
-![Rev A on the bench](bench_test/photos/board_on_bench.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="bench_test/photos/gallery/stack.jpg" alt="The control board stacked on the power board"><br><sub>Rev A on its heat-pipe tower</sub></td>
+    <td width="33%" align="center"><img src="bench_test/photos/gallery/boards.jpg" alt="The two Rev A boards side by side"><br><sub>Power board, control board</sub></td>
+    <td width="33%" align="center"><img src="bench_test/photos/gallery/probing.jpg" alt="Scope probes on the board, supply and meter behind"><br><sub>Probing, 21 Nov 2026</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="bench_test/photos/gallery/layout.jpg" alt="Layout of both boards with numbered call-outs"><br><sub>Layout, called out</sub></td>
+    <td width="33%" align="center"><img src="bench_test/photos/gallery/thermocouple.jpg" alt="Thermocouple taped down between the boards"><br><sub>Thermocouple on the heatsink pad</sub></td>
+    <td width="33%" align="center"><img src="bench_test/photos/gallery/load-step.jpg" alt="Labelled scope capture of a load step"><br><sub>Load step, 0.1 to 1.8 A</sub></td>
+  </tr>
+</table>
 
 ## Measured
 
